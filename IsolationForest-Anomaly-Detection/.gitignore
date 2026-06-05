@@ -1,0 +1,14 @@
+# datasets
+*.csv
+
+# model files
+*.pkl
+
+# outputs
+outputs/
+
+# cache
+__pycache__/
+*.pyc
+
+.DS_Store
